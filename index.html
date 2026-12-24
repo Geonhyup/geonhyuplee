@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Geonhyup Lee | Senior Research Engineer, Holiday Robotics</title>
     <meta name="description" content="Geonhyup Lee is a Senior Research Engineer at Holiday Robotics, working on multimodal robot learning and contact-rich manipulation.">
-    <meta name="theme-color" content="#f7f9fb">
+    <meta name="theme-color" content="#f7f6f2">
     <link rel="icon" href="figure/photo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,8 +28,10 @@
     <main class="container">
         <section class="hero-section" id="about" aria-labelledby="profile-name">
             <div class="hero-content">
-                <h1 id="profile-name">Geonhyup Lee</h1>
-                <p class="role">Senior Research Engineer <span class="role-divider">·</span> <a href="https://holiday-robotics.com/" target="_blank" rel="noopener noreferrer">Holiday Robotics</a></p>
+                <div class="hero-identity">
+                    <h1 id="profile-name">Geonhyup Lee</h1>
+                    <p class="role">Senior Research Engineer <span class="role-divider">·</span> <a href="https://holiday-robotics.com/" target="_blank" rel="noopener noreferrer">Holiday Robotics</a></p>
+                </div>
                 <p class="hero-text">
                     I develop scalable frameworks for multimodal action learning, focusing on collecting large-scale vision,
                     force, and tactile datasets to train models that generalize to contact-rich tasks. My goal is to enable
@@ -57,6 +59,7 @@
             <h2 id="news-heading">News</h2>
             <ul class="news-list">
                 <li><time datetime="2026">2026</time><div><a href="#grounding-force">Grounding Force</a> accepted to <strong>ICLR 2027</strong>.</div></li>
+                <li><time datetime="2026-11">Nov 2026</time><div>Our <a href="#holidayfactory">HolidayFactory 1.0</a> technical report on industrial robot simulation and evaluation is now on <strong>arXiv</strong>.</div></li>
                 <li><time datetime="2026-04">Apr 2026</time><div>Our work on <a href="#hierarchical-llm">hierarchical multi-robot orchestration</a> published in <strong>IEEE Access</strong>.</div></li>
                 <li><time datetime="2026-01">Jan 2026</time><div><a href="#manipforce">ManipForce</a> and <a href="#bigraspformer">BiGraspFormer</a> accepted to <strong>ICRA 2026</strong> in Vienna, Austria.</div></li>
                 <li><time datetime="2025-08">Aug 2025</time><div><a href="#graspclutter6d">GraspClutter6D</a> accepted to <strong>IEEE Robotics and Automation Letters (RA-L)</strong>.</div></li>
@@ -82,6 +85,23 @@
                         <div class="pub-links">
                             <a href="https://openreview.net/forum?id=CQaSbDjtYm" target="_blank" rel="noopener noreferrer">OpenReview <span aria-hidden="true">↗</span></a>
                             <a href="https://groundingforce.github.io/" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="pub-card" id="holidayfactory">
+                    <a class="pub-teaser" href="https://arxiv.org/abs/2611.11789" target="_blank" rel="noopener noreferrer" aria-label="HolidayFactory 1.0 paper">
+                        <img src="figure/holidayfactory.webp" alt="A humanoid robot in a simulated industrial workplace from HolidayFactory" loading="lazy" decoding="async">
+                    </a>
+                    <div class="pub-info">
+                        <p class="pub-venue preprint">Technical report · 2026</p>
+                        <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.11789" target="_blank" rel="noopener noreferrer">HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks</a></h3>
+                        <p class="pub-authors"><span class="team-author">Holiday Robotics</span> — Jeongmin Lee, Taehyeon Kim, Dohyun Jang, Minji Lee, Seonghun Oh, Dongwoo Park, <strong>Geonhyup Lee</strong>, Jaehyung Kim, Jaemin Yoon, Jinseop Bok, Jungwoo Kim, Minseok Yang, Philsik Chang, Soomin Lee</p>
+                        <p class="pub-description">An industrial robot evaluation framework combining physics-based simulation, agentic scene construction, and 24/7-Bench, which measures repeated jobs without resetting the environment.</p>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/abs/2611.11789" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
+                            <a href="https://arxiv.org/pdf/2611.11789" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+                            <a href="https://holiday-robotics.com/blog/simulating-things-that-decide/" target="_blank" rel="noopener noreferrer">Research note <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
                 </article>
