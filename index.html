@@ -18,8 +18,8 @@
             <a class="site-name" href="#top">Geonhyup Lee</a>
             <div class="nav-links">
                 <a href="#about">About</a>
-                <a href="#news">News</a>
                 <a href="#publications">Publications</a>
+                <a href="#news">News</a>
                 <a href="#awards">Awards</a>
             </div>
         </nav>
@@ -33,15 +33,13 @@
                     <p class="role">Senior Research Engineer <span class="role-divider">·</span> <a href="https://holiday-robotics.com/" target="_blank" rel="noopener noreferrer">Holiday Robotics</a></p>
                 </div>
                 <p class="hero-text">
-                    I develop scalable frameworks for multimodal action learning, focusing on collecting large-scale vision,
-                    force, and tactile datasets to train models that generalize to contact-rich tasks. My goal is to enable
-                    human-level bimanual manipulation.
+                    I develop multimodal action learning frameworks using large-scale vision, force, and tactile data for
+                    contact-rich manipulation, with the goal of achieving human-level bimanual manipulation.
                 </p>
                 <p class="hero-text academic-background">
-                    My academic background includes doctoral research in AI Convergence at Gwangju Institute of Science
-                    and Technology (GIST), advised by Prof. Kyoobin Lee. I earned my master's degree in Integrated Technology
-                    at GIST under Prof. Jungwon Yoon, researching the optimal design and control of cable-driven parallel
-                    robots (CDPR) with series elastic actuators to improve system versatility and wrench feasibility.
+                    At Gwangju Institute of Science and Technology (GIST), I conducted doctoral research in AI Convergence
+                    with Prof. Kyoobin Lee and earned my M.S. in Integrated Technology under Prof. Jungwon Yoon, studying
+                    cable-driven parallel robots and series elastic actuators to improve versatility and wrench feasibility.
                 </p>
                 <div class="social-links" aria-label="Profile links">
                     <a href="mailto:lghjayly@gm.gist.ac.kr">Email</a>
@@ -55,18 +53,6 @@
             </div>
         </section>
 
-        <section class="page-section" id="news" aria-labelledby="news-heading">
-            <h2 id="news-heading">News</h2>
-            <ul class="news-list">
-                <li><time datetime="2026">2026</time><div><a href="#grounding-force">Grounding Force</a> accepted to <strong>ICLR 2027</strong>.</div></li>
-                <li><time datetime="2026-11">Nov 2026</time><div>Our <a href="#holidayfactory">HolidayFactory 1.0</a> technical report on industrial robot simulation and evaluation is now on <strong>arXiv</strong>.</div></li>
-                <li><time datetime="2026-04">Apr 2026</time><div>Our work on <a href="#hierarchical-llm">hierarchical multi-robot orchestration</a> published in <strong>IEEE Access</strong>.</div></li>
-                <li><time datetime="2026-01">Jan 2026</time><div><a href="#manipforce">ManipForce</a> and <a href="#bigraspformer">BiGraspFormer</a> accepted to <strong>ICRA 2026</strong> in Vienna, Austria.</div></li>
-                <li><time datetime="2025-08">Aug 2025</time><div><a href="#graspclutter6d">GraspClutter6D</a> accepted to <strong>IEEE Robotics and Automation Letters (RA-L)</strong>.</div></li>
-                <li><time datetime="2024-10">Oct 2024</time><div><a href="#polyfit">PolyFit</a> presented at <strong>IROS 2024</strong> in Abu Dhabi.</div></li>
-            </ul>
-        </section>
-
         <section class="page-section" id="publications" aria-labelledby="publications-heading">
             <div class="section-heading">
                 <h2 id="publications-heading">Selected publications</h2>
@@ -78,11 +64,11 @@
                         <img src="figure/groundingforce.jpg" alt="Dual-arm robot manipulating objects for Grounding Force" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">ICLR 2027</p>
                         <h3 class="pub-title"><a href="https://openreview.net/forum?id=CQaSbDjtYm" target="_blank" rel="noopener noreferrer">Grounding Force: Image-Aligned Contact and Force Prediction for Vision-Language-Action Models</a></h3>
                         <p class="pub-authors">Kangmin Kim, Hyunjin Cho, Sangmin Park, Sangbeom Lee, <strong>Geonhyup Lee</strong>, Kyoobin Lee</p>
                         <p class="pub-description">A vision-language-action framework that learns image-aligned contact and force prediction in simulation without requiring force or tactile sensors at inference time.</p>
                         <div class="pub-links">
+                            <span class="pub-venue">ICLR 2027</span>
                             <a href="https://openreview.net/forum?id=CQaSbDjtYm" target="_blank" rel="noopener noreferrer">OpenReview <span aria-hidden="true">↗</span></a>
                             <a href="https://groundingforce.github.io/" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
                         </div>
@@ -94,11 +80,11 @@
                         <img src="figure/holidayfactory.webp" alt="A humanoid robot in a simulated industrial workplace from HolidayFactory" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue preprint">Technical report · 2026</p>
                         <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.11789" target="_blank" rel="noopener noreferrer">HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks</a></h3>
                         <p class="pub-authors"><span class="team-author">Holiday Robotics</span> — Jeongmin Lee, Taehyeon Kim, Dohyun Jang, Minji Lee, Seonghun Oh, Dongwoo Park, <strong>Geonhyup Lee</strong>, Jaehyung Kim, Jaemin Yoon, Jinseop Bok, Jungwoo Kim, Minseok Yang, Philsik Chang, Soomin Lee</p>
                         <p class="pub-description">An industrial robot evaluation framework combining physics-based simulation, agentic scene construction, and 24/7-Bench, which measures repeated jobs without resetting the environment.</p>
                         <div class="pub-links">
+                            <span class="pub-venue preprint">Technical report · 2026</span>
                             <a href="https://arxiv.org/abs/2611.11789" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
                             <a href="https://arxiv.org/pdf/2611.11789" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
                             <a href="https://holiday-robotics.com/blog/simulating-things-that-decide/" target="_blank" rel="noopener noreferrer">Research note <span aria-hidden="true">↗</span></a>
@@ -115,10 +101,10 @@
                         </picture>
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">ICRA 2026</p>
                         <h3 class="pub-title"><a href="https://arxiv.org/abs/2509.19047" target="_blank" rel="noopener noreferrer">ManipForce: Force-Guided Policy Learning with Frequency-Aware Representation for Contact-Rich Manipulation</a></h3>
                         <p class="pub-authors"><strong>Geonhyup Lee</strong>, Youngjin Lee, Kangmin Kim, Seongju Lee, Sangjun Noh, Seunghyeok Back, Kyoobin Lee</p>
                         <div class="pub-links">
+                            <span class="pub-venue">ICRA 2026</span>
                             <a href="https://arxiv.org/abs/2509.19047" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
                             <a href="https://sites.google.com/view/manipforce/" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
                         </div>
@@ -134,10 +120,10 @@
                         </picture>
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">ICRA 2026</p>
                         <h3 class="pub-title"><a href="https://arxiv.org/abs/2509.19142" target="_blank" rel="noopener noreferrer">BiGraspFormer: End-to-End Bimanual Grasp Transformer</a></h3>
                         <p class="pub-authors">Kangmin Kim, Seunghyeok Back, <strong>Geonhyup Lee</strong>, Sangbeom Lee, Sangjun Noh, Kyoobin Lee</p>
                         <div class="pub-links">
+                            <span class="pub-venue">ICRA 2026</span>
                             <a href="https://arxiv.org/abs/2509.19142" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
                             <a href="https://sites.google.com/view/bigraspformer" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
                         </div>
@@ -149,11 +135,11 @@
                         <img src="figure/hierarchical-llm.jpg" alt="Heterogeneous robotic system working on electrical equipment" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">IEEE Access 2026</p>
                         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11482138" target="_blank" rel="noopener noreferrer">A Hierarchical LLM-Based Framework for Heterogeneous Multi-Robot Orchestration in High-Risk Energy Facility Maintenance</a></h3>
                         <p class="pub-authors">Jungi Lee, Seu-Jan Kim, <strong>Geonhyup Lee</strong>, Kangmin Kim, Jimin Jeon, Seok-Kap Ko, Kyoobin Lee</p>
                         <p class="pub-description">A hierarchical language-model framework for coordinating heterogeneous robots in high-risk energy facility maintenance.</p>
                         <div class="pub-links">
+                            <span class="pub-venue">IEEE Access 2026</span>
                             <a href="https://ieeexplore.ieee.org/abstract/document/11482138" target="_blank" rel="noopener noreferrer">IEEE Xplore <span aria-hidden="true">↗</span></a>
                             <a href="https://ksp.etri.re.kr/ksp/article/file/72606.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
                         </div>
@@ -169,10 +155,10 @@
                         </picture>
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue preprint">Under review</p>
                         <h3 class="pub-title"><a href="https://youtu.be/ONNxIl9NiPQ" target="_blank" rel="noopener noreferrer">AssemFormer: Generalizable Vision-Force Guided Multi-Pin Assembly via Zero-Shot Sim-to-Real Approach</a></h3>
                         <p class="pub-authors"><strong>Geonhyup Lee</strong>, Sungho Shin, Joosoon Lee, Kangmin Kim, Sangbeom Lee, Youngjin Lee, Kyoobin Lee</p>
                         <div class="pub-links">
+                            <span class="pub-venue preprint">Under review</span>
                             <a href="https://youtu.be/ONNxIl9NiPQ" target="_blank" rel="noopener noreferrer">Video <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -183,10 +169,10 @@
                         <img src="figure/3dfdp.png" alt="3D flow diffusion policy research figure" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue preprint">Under review</p>
                         <h3 class="pub-title"><a href="https://arxiv.org/abs/2509.18676" target="_blank" rel="noopener noreferrer">3D Flow Diffusion Policy: Visuomotor Policy Learning via Generating Flow in 3D Space</a></h3>
                         <p class="pub-authors">Sangjun Noh, Dongwoo Nam, Kangmin Kim, <strong>Geonhyup Lee</strong>, Yeonguk Yu, Raeyoung Kang, Kyoobin Lee</p>
                         <div class="pub-links">
+                            <span class="pub-venue preprint">Under review</span>
                             <a href="https://arxiv.org/abs/2509.18676" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
                             <a href="https://sites.google.com/view/3dfdp/home" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
                         </div>
@@ -198,10 +184,10 @@
                         <img src="figure/graspclutter6d.png" alt="GraspClutter6D dataset examples" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">RA-L 2025</p>
                         <h3 class="pub-title"><a href="https://arxiv.org/pdf/2504.06866" target="_blank" rel="noopener noreferrer">GraspClutter6D: A Large-scale Dataset for Robotic Grasping and Perception in Clutter</a></h3>
                         <p class="pub-authors">Seunghyeok Back, Joosoon Lee, Kangmin Kim, Heeseon Rho, <strong>Geonhyup Lee</strong>, Raeyong Kang, Sangbeom Lee, Sangjun Noh, Kyoobin Lee</p>
                         <div class="pub-links">
+                            <span class="pub-venue">RA-L 2025</span>
                             <a href="https://arxiv.org/pdf/2504.06866" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
                             <a href="https://sites.google.com/view/graspclutter6d" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
                         </div>
@@ -213,10 +199,10 @@
                         <img src="figure/polyfit.png" alt="PolyFit peg-in-hole assembly experiments" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">IROS 2024</p>
                         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10802554" target="_blank" rel="noopener noreferrer">PolyFit: A Peg-in-hole Assembly Framework for Unseen Polygon Shapes via Sim-to-real Adaptation</a></h3>
                         <p class="pub-authors"><strong>Geonhyup Lee*</strong>, Joosoon Lee*, Sangjun Noh, Minhwan Ko, Kangmin Kim, Kyoobin Lee</p>
                         <div class="pub-links">
+                            <span class="pub-venue">IROS 2024</span>
                             <a href="https://ieeexplore.ieee.org/abstract/document/10802554" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
                             <a href="https://sites.google.com/view/polyfit-peginhole" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
                         </div>
@@ -228,10 +214,10 @@
                         <img src="figure/tnsre.png" alt="Haptic cane gait study illustration" loading="lazy" decoding="async">
                     </a>
                     <div class="pub-info">
-                        <p class="pub-venue">IEEE TNSRE 2021</p>
                         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/9580779" target="_blank" rel="noopener noreferrer">Comparative study on overground gait of stroke survivors with a conventional cane and a haptic cane</a></h3>
                         <p class="pub-authors">Hosu Lee, Amre Eizad, <strong>Geonhyup Lee</strong>, Muhammad Raheel Afzal, Jiyong Yoon, Min-Kyun Oh, Jungwon Yoon</p>
                         <div class="pub-links">
+                            <span class="pub-venue">IEEE TNSRE 2021</span>
                             <a href="https://ieeexplore.ieee.org/abstract/document/9580779" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
                         </div>
                     </div>
@@ -239,9 +225,23 @@
             </div>
         </section>
 
+        <section class="page-section" id="news" aria-labelledby="news-heading">
+            <h2 id="news-heading">News</h2>
+            <ul class="news-list">
+                <li><time datetime="2026-12">Dec 2026</time><div>DynaEgo received the <strong>Best System Paper Award</strong> at RiTA 2026.</div></li>
+                <li><time datetime="2026">2026</time><div><a href="#grounding-force">Grounding Force</a> accepted to <strong>ICLR 2027</strong>.</div></li>
+                <li><time datetime="2026-11">Nov 2026</time><div>Our <a href="#holidayfactory">HolidayFactory 1.0</a> technical report on industrial robot simulation and evaluation is now on <strong>arXiv</strong>.</div></li>
+                <li><time datetime="2026-04">Apr 2026</time><div>Our work on <a href="#hierarchical-llm">hierarchical multi-robot orchestration</a> published in <strong>IEEE Access</strong>.</div></li>
+                <li><time datetime="2026-01">Jan 2026</time><div><a href="#manipforce">ManipForce</a> and <a href="#bigraspformer">BiGraspFormer</a> accepted to <strong>ICRA 2026</strong> in Vienna, Austria.</div></li>
+                <li><time datetime="2025-08">Aug 2025</time><div><a href="#graspclutter6d">GraspClutter6D</a> accepted to <strong>IEEE Robotics and Automation Letters (RA-L)</strong>.</div></li>
+                <li><time datetime="2024-10">Oct 2024</time><div><a href="#polyfit">PolyFit</a> presented at <strong>IROS 2024</strong> in Abu Dhabi.</div></li>
+            </ul>
+        </section>
+
         <section class="page-section" id="awards" aria-labelledby="awards-heading">
             <h2 id="awards-heading">Awards &amp; honors</h2>
             <ul class="news-list awards-list">
+                <li><time datetime="2026">2026</time><div><strong>Best System Paper Award</strong>, RiTA 2026 — DynaEgo (Daejeon, Korea)</div></li>
                 <li><time datetime="2026">2026</time><div>Finalist Excellence Award, RoCo Challenge @ AAAI 2026</div></li>
                 <li><time datetime="2022">2022</time><div>Outstanding Paper Award, ICROS-KROS 2022</div></li>
                 <li><time datetime="2018">2018</time><div>Social Contribution Award, PKNU Capstone Contest</div></li>
