@@ -1,11 +1,12 @@
 :root {
     color-scheme: light;
-    --background: #fdfcfa;
-    --text: #22282d;
-    --body: #42494f;
-    --muted: #666e76;
-    --link: #255b81;
-    --rule: #e3e3df;
+    --holiday-green: #24d17c;
+    --background: #fbfdfb;
+    --text: #172d22;
+    --body: #344a3f;
+    --muted: #576b60;
+    --link: #126342;
+    --rule: #d3e4d9;
 }
 
 * {
@@ -19,6 +20,7 @@ html {
 
 body {
     margin: 0;
+    border-top: 3px solid var(--holiday-green);
     background: var(--background);
     color: var(--text);
     font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -35,6 +37,12 @@ a {
 
 a:hover {
     text-decoration: underline;
+    text-decoration-color: var(--holiday-green);
+}
+
+::selection {
+    color: var(--text);
+    background: #b9f3d6;
 }
 
 a:focus-visible {
@@ -68,7 +76,7 @@ img {
 }
 
 .nav-links a {
-    color: var(--muted);
+    color: var(--link);
 }
 
 .nav-links a:hover {
@@ -99,6 +107,9 @@ img {
 
 .role a {
     font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--holiday-green);
+    text-decoration-thickness: 2px;
 }
 
 .role-divider {
@@ -144,6 +155,7 @@ img {
 }
 
 .page-section h2 {
+    color: #164d34;
     margin: 0 0 10px;
     font-size: 24px;
     font-weight: 600;
@@ -228,7 +240,7 @@ img {
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: #f1f0ec;
+    background: #edf4ef;
     border-radius: 3px;
 }
 
