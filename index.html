@@ -7,25 +7,17 @@
     <meta name="description" content="Geonhyup Lee is a Senior Research Engineer at Holiday Robotics, working on multimodal robot learning and contact-rich manipulation.">
     <meta name="theme-color" content="#24d17c">
     <link rel="icon" href="figure/photo.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=41bdcf83">
+    <link rel="stylesheet" href="style.css?v=d2d4cd28">
 </head>
 <body>
-    <header class="site-header" id="top">
-        <nav class="navigation container" aria-label="Main navigation">
-            <a class="site-name" href="#top">Geonhyup Lee<span>.</span></a>
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#news">News</a>
-                <a href="#publications">Publications</a>
-                <a href="#awards">Awards</a>
-            </div>
-        </nav>
-    </header>
+    <nav class="skip-nav" aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+    </nav>
 
-    <main class="container">
+    <main id="top">
         <section class="hero-section" id="about" aria-labelledby="profile-name">
             <div class="hero-content">
                 <div class="hero-identity">
@@ -36,11 +28,14 @@
                     I develop multimodal action learning frameworks using large-scale vision, force, and tactile data for
                     contact-rich manipulation, with the goal of achieving human-level bimanual manipulation.
                 </p>
-                <p class="hero-text academic-background">
+                <details class="bio">
+                    <summary>Academic background</summary>
+                    <p>
                     At Gwangju Institute of Science and Technology (GIST), I conducted doctoral research in AI Convergence
                     with Prof. Kyoobin Lee and earned my M.S. in Integrated Technology under Prof. Jungwon Yoon, studying
                     cable-driven parallel robots and series elastic actuators to improve versatility and wrench feasibility.
                 </p>
+                </details>
                 <div class="social-links" aria-label="Profile links">
                     <a href="mailto:lghjayly@gm.gist.ac.kr">Email</a>
                     <a href="https://scholar.google.co.kr/citations?user=m7CNdK0AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
@@ -59,11 +54,16 @@
                 <li><time datetime="2026-12">Dec 2026</time><div><a href="#rita-award">DynaEgo</a> received the Best System Paper Award at <strong>RiTA 2026</strong>.</div></li>
                 <li><time datetime="2026">2026</time><div><a href="#grounding-force">Grounding Force</a> accepted to <strong>ICLR 2027</strong>.</div></li>
                 <li><time datetime="2026-11">Nov 2026</time><div>Our <a href="#holidayfactory">HolidayFactory 1.0</a> technical report on industrial robot simulation and evaluation is now on <strong>arXiv</strong>.</div></li>
-                <li><time datetime="2026-04">Apr 2026</time><div>Our work on <a href="#hierarchical-llm">hierarchical multi-robot orchestration</a> published in <strong>IEEE Access</strong>.</div></li>
-                <li><time datetime="2026-01">Jan 2026</time><div><a href="#manipforce">ManipForce</a> and <a href="#bigraspformer">BiGraspFormer</a> accepted to <strong>ICRA 2026</strong> in Vienna, Austria.</div></li>
-                <li><time datetime="2025-08">Aug 2025</time><div><a href="#graspclutter6d">GraspClutter6D</a> accepted to <strong>IEEE Robotics and Automation Letters (RA-L)</strong>.</div></li>
-                <li><time datetime="2024-10">Oct 2024</time><div><a href="#polyfit">PolyFit</a> presented at <strong>IROS 2024</strong> in Abu Dhabi.</div></li>
             </ul>
+            <details class="older">
+                <summary>Earlier news</summary>
+                <ul class="news-list">
+                    <li><time datetime="2026-04">Apr 2026</time><div>Our work on <a href="#hierarchical-llm">hierarchical multi-robot orchestration</a> published in <strong>IEEE Access</strong>.</div></li>
+                    <li><time datetime="2026-01">Jan 2026</time><div><a href="#manipforce">ManipForce</a> and <a href="#bigraspformer">BiGraspFormer</a> accepted to <strong>ICRA 2026</strong> in Vienna, Austria.</div></li>
+                    <li><time datetime="2025-08">Aug 2025</time><div><a href="#graspclutter6d">GraspClutter6D</a> accepted to <strong>IEEE Robotics and Automation Letters (RA-L)</strong>.</div></li>
+                    <li><time datetime="2024-10">Oct 2024</time><div><a href="#polyfit">PolyFit</a> presented at <strong>IROS 2024</strong> in Abu Dhabi.</div></li>
+                </ul>
+            </details>
         </section>
 
         <section class="page-section" id="publications" aria-labelledby="publications-heading">
