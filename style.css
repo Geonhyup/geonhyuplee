@@ -216,10 +216,10 @@ img {
 
 .pub-card {
     display: grid;
-    grid-template-columns: 184px minmax(0, 1fr);
+    grid-template-columns: 216px minmax(0, 1fr);
     align-items: start;
-    gap: 20px;
-    padding: 13px 0;
+    gap: 24px;
+    padding: 18px 0;
     border-bottom: 1px solid var(--rule);
     scroll-margin-top: 16px;
 }
@@ -252,8 +252,8 @@ img {
 }
 
 .pub-title {
-    margin: 0 0 4px;
-    font-size: 17px;
+    margin: 0 0 6px;
+    font-size: 19px;
     font-weight: 600;
     line-height: 1.35;
 }
@@ -263,9 +263,9 @@ img {
 }
 
 .pub-authors {
-    margin: 0 0 5px;
+    margin: 0 0 7px;
     color: var(--muted);
-    font-size: 14.5px;
+    font-size: 15.5px;
     line-height: 1.4;
 }
 
@@ -283,8 +283,8 @@ img {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 3px 12px;
-    font-size: 14px;
+    gap: 4px 13px;
+    font-size: 15px;
     line-height: 1.4;
 }
 
@@ -297,9 +297,6 @@ img {
     color: var(--muted);
 }
 
-.pub-links a {
-    font-size: 14px;
-}
 
 .pub-card:target .pub-title,
 .awards-list li:target strong {
@@ -350,7 +347,7 @@ img {
     }
 
     .pub-card {
-        grid-template-columns: 145px minmax(0, 1fr);
+        grid-template-columns: 165px minmax(0, 1fr);
         gap: 15px;
     }
 }
@@ -443,13 +440,13 @@ img {
     }
 
     .pub-card {
-        grid-template-columns: 116px minmax(0, 1fr);
+        grid-template-columns: 130px minmax(0, 1fr);
         grid-template-areas:
             "title title"
             "authors authors"
             "teaser links";
-        gap: 7px 12px;
-        padding: 12px 0;
+        gap: 9px 12px;
+        padding: 15px 0;
     }
 
     .pub-info {
@@ -459,13 +456,13 @@ img {
     .pub-title {
         grid-area: title;
         margin: 0;
-        font-size: 16px;
+        font-size: 17.5px;
     }
 
     .pub-authors {
         grid-area: authors;
         margin: 0;
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .pub-teaser {
